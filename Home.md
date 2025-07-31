@@ -1,5 +1,9 @@
 Welcome to the TavoWEB-Analytics wiki!
 
+## Kaip rasti API Raktą?
+
+API Raktą rasite čia: https://analytics.tavoweb.eu/account/api 
+
 ## Kaip rasti puslapio id?
 
 Redaguotami puslapi matysite ji URL...
